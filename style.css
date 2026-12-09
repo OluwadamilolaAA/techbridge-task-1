@@ -235,6 +235,7 @@ h4 {
   box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
 }
 
+
 .program-icon {
   width: 50px;
   height: 50px;
@@ -246,6 +247,8 @@ h4 {
   font-weight: 700;
   margin-bottom: 15px;
 }
+
+
 
 .blue-bg {
   background-color: #eff6ff;
@@ -285,6 +288,149 @@ h4 {
 .feature-list span {
   color: #0d9488;
   font-size: 16px;
+}
+
+.nav-links a.active {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.card-top-row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.card-top-row .program-icon {
+  margin-bottom: 0;
+}
+
+.track-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.program-detail-card .track-tagline {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 12px;
+  padding-bottom: 0;
+}
+
+.program-detail-card .card-body-text {
+  font-size: 15px;
+  margin-bottom: 24px;
+  padding-bottom: 0;
+}
+
+.skills-block {
+  margin-bottom: 24px;
+}
+
+.skills-block h4{
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #64748b;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.skill-tags{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tags li{
+  background-color: #f1f5f9;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.syllabus-details {
+  margin-top: auto;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 16px;
+}
+
+.syllabus-details summary{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2563eb;
+  cursor: pointer;
+  list-style: none;
+  
+}
+
+.syllabus-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.syllabus-details summary::after{
+  content: " +";
+  font-weight: 700;
+}
+
+.syllabus-details[open] summary::after{
+  content: " -";
+}
+
+.syllabus-details .feature-list {
+  margin-top: 14px;
+}
+
+.diff-card{
+  border-top: 4px solid #e2e8f0;
+}
+
+.diff-blue {
+  border-top-color: #2563eb;
+}
+
+.diff-teal {
+  border-top-color: #0d9488;
+}
+
+.diff-badge{
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.diff-card h3 {
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.diff-list{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.diff-list li {
+  font-size: 15px;
+  color: #475569;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.diff-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.diff-list strong {
+  color: #0f172a;
 }
 
 .internship {
@@ -347,6 +493,7 @@ h4 {
   font-size: 18px;
   font-weight: 700;
   margin-bottom: 20px;
+  
 }
 
 .cta-banner {
