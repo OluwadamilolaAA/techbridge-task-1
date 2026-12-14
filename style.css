@@ -593,6 +593,217 @@ h4 {
   font-size: 13px;
 }
 
+.journey-stats{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.stats-pills{
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px 24px;
+  text-align: center;
+  min-width: 170px;
+}
+
+.stats-pills strong{
+  display: block;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.stats-pills span{
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.stage-card{
+  padding: 24px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.stage-card h4{
+  font-size: 17px;
+  margin-top: 14px;
+  margin-bottom: 8px;
+}
+
+.stage-card p{
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 0;
+}
+
+.level-badge{
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.level-beginner{
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+
+.level-beg-int {
+  background-color: #f0fdfa;
+  color: #0d9488;
+}
+
+.level-intermediate {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.level-int-adv {
+  background-color: #f3e8ff;
+  color: #7e22ce;
+}
+
+.internship-header strong{
+  font-weight: 800;
+}
+
+.roadmap-timeline{
+  position: relative;
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.roadmap-timeline::before{
+  content: "";
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  left: 44px;
+  width: 3px;
+  background: linear-gradient(180deg, #2563eb 0%, #0d9488 100%);
+  border-radius: 999px;
+}
+
+.roadmap-item{
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 24px;
+  align-items: start;
+  position: relative;
+}
+
+.roadmap-marker{
+  display: flex;
+  justify-content: center;
+  padding-top: 18px;
+  z-index: 2;
+}
+
+.day-chip{
+  background-color: #0f172a;
+  color: #ffffff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 4px solid #f8fafc;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.12);
+  white-space: nowrap;
+}
+
+.marker-current .day-chip{
+  background-color: #2563eb;
+}
+
+.task-card {
+  padding: 28px 32px;
+}
+
+.task-card-current {
+  border: 2px solid #2563eb;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.08);
+}
+
+.task-meta-row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.task-badges{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.task-number{
+  color: #0f172a;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background-color: #f1f5f9;
+  padding: 5px 12px;
+  border-radius: 8px;
+}
+
+.status-pill{
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.status-available {
+  background-color: #ecfdf5;
+  color: #059669;
+}
+
+.status-current {
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+
+.status-upcoming {
+  background-color: #f1f5f9;
+  color: #64748b;
+}
+
+.task-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.task-card .task-summary{
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 18px;
+  padding-bottom: 0;
+}
+
 @media (max-width: 850px) {
   .nav-links {
     display: none;
@@ -611,5 +822,37 @@ h4 {
 
   .hero-text h1 {
     font-size: 34px;
+  }
+}
+
+@media (max-width: 960px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .roadmap-timeline::before {
+    left: 20px;
+  }
+
+  .roadmap-item {
+    grid-template-columns: 1fr;
+    padding-left: 44px;
+  }
+
+  .roadmap-marker {
+    justify-content: flex-start;
+    padding-top: 0;
+    margin-left: -44px;
+    margin-bottom: -10px;
+  }
+
+  .task-card {
+    padding: 22px;
   }
 }
