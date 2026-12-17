@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Internship Tasks | TechBridge — 30-Day Practical Journey</title>
+    <title>Internship Roadmap | TechBridge — 30-Day Practical Journey</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,18 +24,39 @@
           />
         </a>
 
+        <!-- Mobile Hamburger / Close Button -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
         <nav class="nav-links" id="navLinks">
           <a href="./index.html#about">About</a>
           <a href="./program.html">Programs</a>
           <a href="./internship.html" class="active">Internship</a>
           <a href="./index.html#community">Community</a>
+          <a
+            href="https://forms.gle/8EbdSy5ttGfLZfjv5"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary nav-cta-mobile"
+            >Apply Now</a
+          >
         </nav>
 
         <a
           href="https://forms.gle/8EbdSy5ttGfLZfjv5"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-primary"
+          class="btn btn-primary nav-cta-desktop"
           >Apply Now</a
         >
       </div>
@@ -47,16 +68,16 @@
         <div class="container hero-container">
           <div class="hero-text">
             <p class="badge">30-Day Practical Internship</p>
-            <h1>Your 8-Task <span>Internship Journey</span></h1>
+            <h1>Interactive <span>Internship Roadmap</span></h1>
             <p>
-              TechBridge provides a structured 30-day practical internship where
-              you progressively develop your web development skills by building
-              real-world, hands-on projects—moving step by step from core HTML
-              &amp; CSS foundations to a complete interactive platform.
+              Explore what you will build during the 30-day TechBridge practical
+              internship. Switch between our Data Analytics and Web Development
+              tracks to inspect all 8 hands-on tasks, release days, and skill
+              progression.
             </p>
           </div>
           <div class="hero-button">
-            <a href="#roadmap" class="btn btn-primary">Explore All 8 Tasks</a>
+            <a href="#roadmap" class="btn btn-primary">Choose Your Track</a>
             <a href="./program.html" class="btn btn-outline"
               >View Learning Programs</a
             >
@@ -69,430 +90,146 @@
               <span>Structured Timeline</span>
             </div>
             <div class="stats-pills">
+              <strong>2 Tracks</strong>
+              <span>Analytics &amp; Web Dev</span>
+            </div>
+            <div class="stats-pills">
               <strong>8 Projects</strong>
               <span>Hands-On Milestones</span>
             </div>
             <div class="stats-pills">
-              <strong>4 Skill Stages</strong>
-              <span>Beginner &rarr; Advanced</span>
+              <strong>3 Skill Levels</strong>
+              <span>Beginner &rarr; Intermediate</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Skill Progression Stages -->
+      <!-- Difficulty Progression Overview -->
       <section class="section">
         <div class="container">
           <div class="program-header">
-            <span class="section-tracks">Skill Progression</span>
+            <span class="section-tracks">Difficulty Progression</span>
             <h2 class="sub">How You Grow Over 30 Days</h2>
             <p>
-              Each milestone builds directly on the work you completed in the
-              previous task, steadily increasing in technical depth.
+              Both tracks follow a progressive 30-day curve so you build core
+              confidence first and finish with an end-to-end capstone project.
             </p>
           </div>
 
-          <div class="grid-4">
+          <div class="grid-3">
             <div class="stage-card">
-              <span class="level-badge level-beginner">Stage 1 • Beginner</span>
-              <h4>Days 1 – 4</h4>
+              <span class="level-badge level-beginner">Beginner</span>
+              <h4>Tasks 1 – 2 &middot; Days 1 – 4</h4>
               <p>
-                Master semantic HTML5 page structure, typography, responsive
-                grids, and clean CSS styling.
+                Build core fundamentals through guided, practical starter tasks
+                that establish your technical workflow.
               </p>
             </div>
 
             <div class="stage-card">
               <span class="level-badge level-beg-int"
-                >Stage 2 • Beginner &rarr; Intermediate</span
+                >Beginner &rarr; Intermediate</span
               >
-              <h4>Days 8 – 11</h4>
+              <h4>Tasks 3 – 4 &middot; Days 8 – 11</h4>
               <p>
-                Design multi-section UI journeys and introduce JavaScript for
-                interactive state and progress tracking.
+                Expand into interactive interfaces, visual storytelling, and
+                foundational logic or query skills.
               </p>
             </div>
 
             <div class="stage-card">
-              <span class="level-badge level-intermediate"
-                >Stage 3 • Intermediate</span
-              >
-              <h4>Days 15 – 19</h4>
+              <span class="level-badge level-intermediate">Intermediate</span>
+              <h4>Tasks 5 – 8 &middot; Days 15 – 26</h4>
               <p>
-                Build structured user onboarding forms, validation flows, and
-                task submission interfaces.
-              </p>
-            </div>
-
-            <div class="stage-card">
-              <span class="level-badge level-int-adv"
-                >Stage 4 • Intermediate &rarr; Advanced</span
-              >
-              <h4>Days 22 – 26</h4>
-              <p>
-                Architect a data-rich intern dashboard and unify every module
-                into one cohesive platform.
+                Tackle multi-part systems, real-world wrangling or onboarding
+                flows, and unify everything in your capstone.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 8-Task Vertical Roadmap -->
+      <!-- Interactive Two-Track Roadmap -->
       <section id="roadmap" class="internship">
         <div class="container">
           <div class="internship-header">
-            <span class="section-tracks">Internship Roadmap</span>
-            <h2 class="sub">All 8 Practical Tasks</h2>
+            <span class="section-tracks">30-Day Practical Internship</span>
+            <h2 class="sub">Choose Your Track</h2>
             <p>
-              Follow the timeline from Day 1 to Day 26. Click
-              <strong>"What You Will Build"</strong> on any task to inspect its
-              deliverables.
+              Select a track below to view its complete 8-task journey without
+              refreshing the page.
             </p>
           </div>
 
-          <div class="roadmap-timeline">
-            <!-- Task 1 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker">
-                <span class="day-chip">Day 1</span>
-              </div>
-              <div class="card task-card">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 01</span>
-                    <span class="level-badge level-beginner">Beginner</span>
-                  </div>
-                  <span class="status-pill status-available"
-                    >&bull; Available</span
-                  >
-                </div>
-                <h3>Build the TechBridge Homepage</h3>
-                <p class="task-summary">
-                  Create the first version of the TechBridge website using HTML
-                  and CSS.
-                </p>
+          <!-- Track Switcher Buttons -->
+          <div
+            class="track-switcher"
+            role="group"
+            aria-label="Internship track selector"
+          >
+            <button
+              type="button"
+              class="track-btn"
+              id="btnDataAnalytics"
+              data-track="data-analytics"
+              aria-pressed="true"
+            >
+              <span class="track-btn-icon blue-bg">A</span>
+              <span class="track-btn-text">
+                <strong>Data Analytics</strong>
+                <small>Sheets, SQL &amp; Insights</small>
+              </span>
+            </button>
 
-                <details class="syllabus-details">
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> Sticky navigation bar with brand identity
-                      and section anchors
-                    </li>
-                    <li>
-                      <span>✓</span> Hero banner introducing TechBridge by
-                      Baselink Services Limited
-                    </li>
-                    <li>
-                      <span>✓</span> Overview cards for Data Analytics, Web
-                      Development, and the 30-Day Internship
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
-
-            <!-- Task 2 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker">
-                <span class="day-chip">Day 4</span>
-              </div>
-              <div class="card task-card">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 02</span>
-                    <span class="level-badge level-beginner">Beginner</span>
-                  </div>
-                  <span class="status-pill status-available"
-                    >&bull; Available</span
-                  >
-                </div>
-                <h3>Build the TechBridge Programs Experience</h3>
-                <p class="task-summary">
-                  Create a Programs experience that presents TechBridge's
-                  available learning programs.
-                </p>
-
-                <details class="syllabus-details">
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> Dedicated multi-track curriculum page
-                      linked to the homepage
-                    </li>
-                    <li>
-                      <span>✓</span> Core skill tags and expandable syllabus
-                      accordions for each track
-                    </li>
-                    <li>
-                      <span>✓</span> Side-by-side program comparison cards to
-                      help learners choose a path
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
-
-            <!-- Task 3 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker marker-current">
-                <span class="day-chip">Day 8</span>
-              </div>
-              <div class="card task-card task-card-current">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 03</span>
-                    <span class="level-badge level-beg-int"
-                      >Beginner &rarr; Intermediate</span
-                    >
-                  </div>
-                  <span class="status-pill status-current"
-                    >&bull; Current Milestone</span
-                  >
-                </div>
-                <h3>Build the Internship Tasks Experience</h3>
-                <p class="task-summary">
-                  Create an interface that presents the TechBridge internship
-                  tasks and helps users understand the internship journey.
-                </p>
-
-                <details class="syllabus-details" open>
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> Chronological 8-task roadmap displaying
-                      task numbers, titles, and release days
-                    </li>
-                    <li>
-                      <span>✓</span> Clear difficulty progression indicators
-                      from Beginner to Advanced
-                    </li>
-                    <li>
-                      <span>✓</span> Seamless cross-page navigation connecting
-                      Home, Programs, and Internship Tasks
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
-
-            <!-- Task 4 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker">
-                <span class="day-chip">Day 11</span>
-              </div>
-              <div class="card task-card">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 04</span>
-                    <span class="level-badge level-beg-int"
-                      >Beginner &rarr; Intermediate</span
-                    >
-                  </div>
-                  <span class="status-pill status-upcoming"
-                    >&bull; Upcoming</span
-                  >
-                </div>
-                <h3>Build an Interactive Task Tracker</h3>
-                <p class="task-summary">
-                  Use JavaScript to make the internship task experience
-                  interactive and allow progress to be tracked.
-                </p>
-
-                <details class="syllabus-details">
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> Interactive task completion toggles and
-                      dynamic progress bars
-                    </li>
-                    <li>
-                      <span>✓</span> Status filters (All, Completed, In
-                      Progress, Upcoming)
-                    </li>
-                    <li>
-                      <span>✓</span> Persistent browser storage so intern
-                      progress stays saved across visits
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
-
-            <!-- Task 5 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker">
-                <span class="day-chip">Day 15</span>
-              </div>
-              <div class="card task-card">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 05</span>
-                    <span class="level-badge level-intermediate"
-                      >Intermediate</span
-                    >
-                  </div>
-                  <span class="status-pill status-upcoming"
-                    >&bull; Upcoming</span
-                  >
-                </div>
-                <h3>Build the Intern Registration Experience</h3>
-                <p class="task-summary">
-                  Create a professional registration/onboarding interface for
-                  TechBridge interns.
-                </p>
-
-                <details class="syllabus-details">
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> Structured onboarding form capturing intern
-                      profile details and chosen track
-                    </li>
-                    <li>
-                      <span>✓</span> Real-time client-side input validation and
-                      clear error feedback
-                    </li>
-                    <li>
-                      <span>✓</span> Confirmation summary state welcoming new
-                      interns into the cohort
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
-
-            <!-- Task 6 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker">
-                <span class="day-chip">Day 19</span>
-              </div>
-              <div class="card task-card">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 06</span>
-                    <span class="level-badge level-intermediate"
-                      >Intermediate</span
-                    >
-                  </div>
-                  <span class="status-pill status-upcoming"
-                    >&bull; Upcoming</span
-                  >
-                </div>
-                <h3>Build the Task Submission System</h3>
-                <p class="task-summary">
-                  Create an interface through which interns can prepare and
-                  submit their task work.
-                </p>
-
-                <details class="syllabus-details">
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> Submission portal for GitHub repository
-                      URLs, live demo links, and developer notes
-                    </li>
-                    <li>
-                      <span>✓</span> Pre-submission checklist verification to
-                      prevent incomplete entries
-                    </li>
-                    <li>
-                      <span>✓</span> Submission history log showing timestamps
-                      and review readiness
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
-
-            <!-- Task 7 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker">
-                <span class="day-chip">Day 22</span>
-              </div>
-              <div class="card task-card">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 07</span>
-                    <span class="level-badge level-int-adv"
-                      >Intermediate &rarr; Advanced</span
-                    >
-                  </div>
-                  <span class="status-pill status-upcoming"
-                    >&bull; Upcoming</span
-                  >
-                </div>
-                <h3>Build the Intern Dashboard</h3>
-                <p class="task-summary">
-                  Create a dashboard where an intern can view their profile,
-                  progress, tasks, and submissions.
-                </p>
-
-                <details class="syllabus-details">
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> Unified workspace displaying intern profile
-                      card, track badge, and completion metrics
-                    </li>
-                    <li>
-                      <span>✓</span> Overview widgets summarizing active
-                      deadlines and submitted deliverables
-                    </li>
-                    <li>
-                      <span>✓</span> Responsive multi-column dashboard layout
-                      adapted for desktop and mobile
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
-
-            <!-- Task 8 -->
-            <article class="roadmap-item">
-              <div class="roadmap-marker">
-                <span class="day-chip">Day 26</span>
-              </div>
-              <div class="card task-card">
-                <div class="task-meta-row">
-                  <div class="task-badges">
-                    <span class="task-number">Task 08</span>
-                    <span class="level-badge level-int-adv"
-                      >Intermediate &rarr; Advanced</span
-                    >
-                  </div>
-                  <span class="status-pill status-upcoming"
-                    >&bull; Upcoming</span
-                  >
-                </div>
-                <h3>Build the Complete TechBridge Internship Platform</h3>
-                <p class="task-summary">
-                  Combine the different components created during the internship
-                  into a complete TechBridge platform.
-                </p>
-
-                <details class="syllabus-details">
-                  <summary>What You Will Build</summary>
-                  <ul class="feature-list">
-                    <li>
-                      <span>✓</span> End-to-end integration of Homepage,
-                      Programs, Task Tracker, Onboarding, Submissions, and
-                      Dashboard
-                    </li>
-                    <li>
-                      <span>✓</span> Consistent design system, shared state
-                      flow, and polished responsive UX
-                    </li>
-                    <li>
-                      <span>✓</span> Production-ready capstone portfolio project
-                      deployed live
-                    </li>
-                  </ul>
-                </details>
-              </div>
-            </article>
+            <button
+              type="button"
+              class="track-btn"
+              id="btnWebDevelopment"
+              data-track="web-development"
+              aria-pressed="false"
+            >
+              <span class="track-btn-icon teal-bg">&lt;/&gt;</span>
+              <span class="track-btn-text">
+                <strong>Web Development</strong>
+                <small>HTML, CSS &amp; JavaScript</small>
+              </span>
+            </button>
           </div>
+
+          <!-- Currently Viewing Banner -->
+          <div class="viewing-banner" id="viewingBanner" aria-live="polite">
+            <div class="viewing-label-group">
+              <span class="viewing-eyebrow">Currently Viewing</span>
+              <h3 id="currentTrackName">DATA ANALYTICS</h3>
+            </div>
+            <p id="currentTrackSummary">
+              Master spreadsheet cleaning, formulas, Pivot Tables, data
+              visualization, and SQL across 8 practical tasks in 30 days.
+            </p>
+          </div>
+
+          <!-- 30-Day Progression Strip -->
+          <div class="day-progression" aria-label="30-day task release schedule">
+            <span class="day-step">Day 1</span>
+            <span class="day-arrow" aria-hidden="true">&rarr;</span>
+            <span class="day-step">Day 4</span>
+            <span class="day-arrow" aria-hidden="true">&rarr;</span>
+            <span class="day-step">Day 8</span>
+            <span class="day-arrow" aria-hidden="true">&rarr;</span>
+            <span class="day-step day-step-current">Day 11</span>
+            <span class="day-arrow" aria-hidden="true">&rarr;</span>
+            <span class="day-step">Day 15</span>
+            <span class="day-arrow" aria-hidden="true">&rarr;</span>
+            <span class="day-step">Day 19</span>
+            <span class="day-arrow" aria-hidden="true">&rarr;</span>
+            <span class="day-step">Day 22</span>
+            <span class="day-arrow" aria-hidden="true">&rarr;</span>
+            <span class="day-step">Day 26</span>
+          </div>
+
+          <!-- Dynamic 8-Task Timeline (Populated by script.js) -->
+          <div class="roadmap-timeline" id="roadmapTimeline"></div>
         </div>
       </section>
 
@@ -589,5 +326,7 @@
         <p>Bridging Learning to Real-World Experience</p>
       </div>
     </footer>
+
+    <script src="./script.js"></script>
   </body>
 </html>

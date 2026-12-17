@@ -16,24 +16,50 @@
   <body>
     <header class="navbar">
       <div class="container nav-container">
-        <a href="#about" class="brand">
+        <a href="./index.html" class="brand">
           <img
             id="logo"
             src="https://res.cloudinary.com/hesd0s4y/image/upload/v1796418282/techbridge-logo_goua59.png"
-            alt="logo"
+            alt="TechBridge logo"
             class="brand-logo"
           />
-          
         </a>
 
+        <!-- Mobile Hamburger / Close Button -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
         <nav class="nav-links" id="navLinks">
-          <a href="#about" class="active">About</a>
-          <a href="./program.html">Program</a>
-          <a href="./internship.html">Internship</a>
-          <a href="#community">Community</a>
+          <a href="./index.html#about">About</a>
+          <a href="./program.html">Programs</a>
+          <a href="./internship.html" class="active">Internship</a>
+          <a href="./index.html#community">Community</a>
+          <a
+            href="https://forms.gle/8EbdSy5ttGfLZfjv5"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary nav-cta-mobile"
+            >Apply Now</a
+          >
         </nav>
 
-        <a href="#apply" class="btn btn-primary">Apply Now</a>
+        <a
+          href="https://forms.gle/8EbdSy5ttGfLZfjv5"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary nav-cta-desktop"
+          >Apply Now</a
+        >
       </div>
     </header>
 
@@ -248,5 +274,6 @@
           <p>Bridging Learning to Real-World Experience</p>
         </div>
     </footer>
+    <script src="./script.js"></script>
   </body>
 </html>
